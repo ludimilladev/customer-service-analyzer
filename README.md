@@ -35,7 +35,7 @@ python3 gerar_dados.py
 
 ## Perguntas que o projeto responde
 
-- [ ] Quais são os horários de pico?
+- [X] Quais são os horários de pico?
 - [ ] Qual o tempo médio da primeira resposta por canal?
 - [ ] Quais assuntos mais geram conversas?
 - [ ] Qual a taxa de resolução por atendente?
