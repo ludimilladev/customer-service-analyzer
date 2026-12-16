@@ -1,0 +1,501 @@
+id,canal,assunto,atendente,inicio,primeira_resposta,fechamento,status,nota
+1,Whatsapp,Reclamação,Pedro Saboia,2026-12-08 15:14:08,2026-12-08 15:38:08,2026-12-08 17:17:08,resolvida,5
+2,Email,Cobrança,João Guedes,2026-12-13 09:13:14,2026-12-13 09:30:14,2026-12-13 10:46:14,resolvida,2
+3,Email,Suporte técnico,Ana Vilela,2026-11-27 16:17:51,2026-11-27 16:45:51,2026-11-27 18:33:51,resolvida,2
+4,Site,Cancelamento,Maria Silva,2026-12-09 16:48:21,2026-12-09 16:52:21,2026-12-09 17:09:21,resolvida,3
+5,Site,Cobrança,Ana Vilela,2026-11-28 18:07:59,2026-11-28 18:20:59,2026-11-28 19:02:59,resolvida,5
+6,Site,Entrega,Maria Silva,2026-11-23 18:04:02,2026-11-23 18:26:02,2026-11-23 19:08:02,resolvida,1
+7,Whatsapp,Dúvida sobre produto,Pedro Saboia,2026-12-01 18:40:53,2026-12-01 18:52:53,2026-12-01 19:42:53,resolvida,2
+8,Whatsapp,Entrega,Maria Silva,2026-11-28 15:46:15,2026-11-28 15:52:15,2026-11-28 16:31:15,resolvida,5
+9,Site,Cobrança,Maria Silva,2026-11-19 10:02:51,2026-11-19 10:13:51,2026-11-19 10:26:51,resolvida,2
+10,Site,Suporte técnico,Ana Vilela,2026-12-03 18:56:58,2026-12-03 19:17:58,2026-12-03 19:55:58,resolvida,2
+11,Site,Reclamação,Lucas Costa,2026-12-02 10:57:37,2026-12-02 11:10:37,2026-12-02 11:32:37,resolvida,5
+12,Whatsapp,Cobrança,Maria Silva,2026-11-25 13:10:50,2026-11-25 13:32:50,2026-11-25 13:45:50,resolvida,4
+13,Email,Entrega,Pedro Saboia,2026-11-28 12:55:00,2026-11-28 13:17:00,,aberta,
+14,Site,Reclamação,Pedro Saboia,2026-12-12 16:18:27,2026-12-12 16:24:27,2026-12-12 18:01:27,resolvida,3
+15,Instagram,Entrega,João Guedes,2026-11-18 21:40:19,2026-11-18 22:07:19,2026-11-18 23:29:19,resolvida,2
+16,Instagram,Entrega,Lucas Costa,2026-11-16 09:00:38,2026-11-16 09:11:38,2026-11-16 09:30:38,resolvida,3
+17,Site,Suporte técnico,João Guedes,2026-12-08 18:56:36,2026-12-08 18:59:36,2026-12-08 20:06:36,resolvida,1
+18,Instagram,Suporte técnico,Ana Vilela,2026-11-28 21:10:16,2026-11-28 21:27:16,,abandonada,
+19,Instagram,Entrega,Maria Silva,2026-11-23 13:19:25,2026-11-23 13:41:25,2026-11-23 14:42:25,resolvida,5
+20,Instagram,Suporte técnico,João Guedes,2026-12-05 13:01:37,2026-12-05 13:19:37,2026-12-05 13:52:37,resolvida,1
+21,Whatsapp,Suporte técnico,João Guedes,2026-11-17 08:02:55,2026-11-17 08:13:55,2026-11-17 08:48:55,resolvida,3
+22,Instagram,Entrega,Maria Silva,2026-11-22 15:59:56,2026-11-22 16:18:56,2026-11-22 16:54:56,resolvida,4
+23,Instagram,Cobrança,João Guedes,2026-11-24 17:27:22,2026-11-24 17:41:22,2026-11-24 19:36:22,resolvida,1
+24,Whatsapp,Cobrança,Ana Vilela,2026-11-22 16:21:51,2026-11-22 16:49:51,2026-11-22 17:18:51,resolvida,2
+25,Instagram,Dúvida sobre produto,Maria Silva,2026-12-07 14:29:15,2026-12-07 14:57:15,,abandonada,
+26,Whatsapp,Cobrança,Lucas Costa,2026-11-19 13:00:05,2026-11-19 13:30:05,,aberta,
+27,Email,Dúvida sobre produto,Ana Vilela,2026-12-09 10:55:25,2026-12-09 11:24:25,2026-12-09 12:17:25,resolvida,1
+28,Site,Dúvida sobre produto,Pedro Saboia,2026-12-02 22:44:46,2026-12-02 23:10:46,2026-12-03 00:46:46,resolvida,4
+29,Site,Suporte técnico,João Guedes,2026-11-27 09:47:34,2026-11-27 09:49:34,,aberta,
+30,Email,Entrega,Lucas Costa,2026-12-10 06:03:32,2026-12-10 06:06:32,,abandonada,
+31,Whatsapp,Reclamação,Maria Silva,2026-12-03 08:07:56,2026-12-03 08:26:56,2026-12-03 09:47:56,resolvida,1
+32,Email,Reclamação,Lucas Costa,2026-11-27 15:33:20,2026-11-27 16:03:20,2026-11-27 17:33:20,resolvida,3
+33,Email,Suporte técnico,Pedro Saboia,2026-12-01 10:20:59,2026-12-01 10:45:59,,abandonada,
+34,Whatsapp,Cobrança,Lucas Costa,2026-12-09 01:32:16,2026-12-09 01:37:16,,abandonada,
+35,Instagram,Cancelamento,Pedro Saboia,2026-12-10 18:28:53,2026-12-10 18:46:53,,aberta,
+36,Whatsapp,Reclamação,Lucas Costa,2026-12-06 15:59:42,2026-12-06 16:03:42,,abandonada,
+37,Whatsapp,Cobrança,Lucas Costa,2026-12-11 09:17:18,2026-12-11 09:37:18,2026-12-11 10:25:18,resolvida,2
+38,Site,Entrega,Ana Vilela,2026-12-07 16:57:58,2026-12-07 17:25:58,2026-12-07 18:51:58,resolvida,4
+39,Whatsapp,Cobrança,Pedro Saboia,2026-11-21 17:08:40,2026-11-21 17:17:40,2026-11-21 18:18:40,resolvida,5
+40,Whatsapp,Cobrança,João Guedes,2026-11-17 16:44:57,2026-11-17 16:49:57,2026-11-17 18:40:57,resolvida,3
+41,Instagram,Dúvida sobre produto,Maria Silva,2026-12-14 14:19:23,2026-12-14 14:48:23,,abandonada,
+42,Whatsapp,Cancelamento,Maria Silva,2026-11-24 21:15:42,2026-11-24 21:19:42,2026-11-24 22:35:42,resolvida,4
+43,Instagram,Suporte técnico,Maria Silva,2026-11-20 21:51:11,2026-11-20 22:20:11,2026-11-20 22:47:11,resolvida,3
+44,Email,Reclamação,Maria Silva,2026-12-07 17:10:50,2026-12-07 17:33:50,2026-12-07 19:29:50,resolvida,1
+45,Instagram,Suporte técnico,Ana Vilela,2026-12-04 18:19:52,2026-12-04 18:45:52,,abandonada,
+46,Instagram,Dúvida sobre produto,Pedro Saboia,2026-12-07 10:55:04,2026-12-07 11:20:04,2026-12-07 12:47:04,resolvida,5
+47,Site,Cobrança,João Guedes,2026-11-17 12:16:11,2026-11-17 12:35:11,,abandonada,
+48,Whatsapp,Entrega,Ana Vilela,2026-12-04 11:46:50,2026-12-04 11:57:50,2026-12-04 13:07:50,resolvida,1
+49,Instagram,Cancelamento,João Guedes,2026-11-23 12:27:00,2026-11-23 12:44:00,,abandonada,
+50,Instagram,Cancelamento,Ana Vilela,2026-12-13 14:42:58,2026-12-13 14:53:58,2026-12-13 16:22:58,resolvida,1
+51,Site,Entrega,Pedro Saboia,2026-11-24 16:26:20,2026-11-24 16:39:20,2026-11-24 17:54:20,resolvida,2
+52,Email,Reclamação,Maria Silva,2026-11-26 10:36:19,2026-11-26 10:49:19,2026-11-26 10:54:19,resolvida,3
+53,Email,Entrega,Lucas Costa,2026-11-25 11:20:29,2026-11-25 11:35:29,2026-11-25 12:07:29,resolvida,5
+54,Instagram,Reclamação,João Guedes,2026-12-06 13:32:42,2026-12-06 13:53:42,2026-12-06 14:09:42,resolvida,2
+55,Instagram,Suporte técnico,Maria Silva,2026-12-15 16:02:15,2026-12-15 16:18:15,2026-12-15 18:01:15,resolvida,1
+56,Instagram,Reclamação,Ana Vilela,2026-11-30 13:25:15,2026-11-30 13:30:15,2026-11-30 13:35:15,resolvida,1
+57,Instagram,Suporte técnico,Lucas Costa,2026-12-01 17:03:35,2026-12-01 17:11:35,,abandonada,
+58,Instagram,Dúvida sobre produto,Lucas Costa,2026-11-28 09:38:20,2026-11-28 10:03:20,,abandonada,
+59,Email,Entrega,Ana Vilela,2026-11-17 15:10:47,2026-11-17 15:38:47,2026-11-17 16:16:47,resolvida,2
+60,Site,Entrega,Ana Vilela,2026-11-25 17:15:17,2026-11-25 17:30:17,2026-11-25 18:11:17,resolvida,2
+61,Site,Entrega,João Guedes,2026-12-11 11:09:14,2026-12-11 11:22:14,2026-12-11 12:57:14,resolvida,2
+62,Email,Cancelamento,Lucas Costa,2026-12-01 07:26:03,2026-12-01 07:33:03,,aberta,
+63,Whatsapp,Entrega,Ana Vilela,2026-11-30 12:00:22,2026-11-30 12:10:22,,aberta,
+64,Email,Entrega,Lucas Costa,2026-11-20 18:38:57,2026-11-20 18:46:57,2026-11-20 19:25:57,resolvida,4
+65,Email,Cancelamento,Ana Vilela,2026-11-22 13:10:53,2026-11-22 13:25:53,,abandonada,
+66,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-11-27 21:42:01,2026-11-27 21:45:01,2026-11-27 22:07:01,resolvida,4
+67,Site,Dúvida sobre produto,Pedro Saboia,2026-12-09 10:29:20,2026-12-09 10:40:20,,aberta,
+68,Email,Cancelamento,João Guedes,2026-11-30 12:01:47,2026-11-30 12:19:47,2026-11-30 13:08:47,resolvida,2
+69,Whatsapp,Cobrança,Maria Silva,2026-12-09 15:53:01,2026-12-09 16:13:01,2026-12-09 16:34:01,resolvida,4
+70,Instagram,Dúvida sobre produto,Pedro Saboia,2026-11-21 15:23:10,2026-11-21 15:43:10,2026-11-21 17:23:10,resolvida,1
+71,Instagram,Cancelamento,João Guedes,2026-11-27 17:01:59,2026-11-27 17:11:59,2026-11-27 18:04:59,resolvida,4
+72,Instagram,Cobrança,Lucas Costa,2026-11-23 19:53:40,2026-11-23 20:01:40,2026-11-23 21:44:40,resolvida,3
+73,Whatsapp,Entrega,João Guedes,2026-12-04 18:34:27,2026-12-04 18:56:27,2026-12-04 20:05:27,resolvida,3
+74,Email,Dúvida sobre produto,João Guedes,2026-12-02 01:23:40,2026-12-02 01:52:40,,aberta,
+75,Email,Suporte técnico,Lucas Costa,2026-11-25 16:17:39,2026-11-25 16:43:39,,abandonada,
+76,Email,Dúvida sobre produto,Lucas Costa,2026-12-07 17:20:54,2026-12-07 17:28:54,,aberta,
+77,Email,Suporte técnico,Ana Vilela,2026-11-27 09:39:42,2026-11-27 09:52:42,2026-11-27 11:00:42,resolvida,3
+78,Instagram,Cancelamento,Pedro Saboia,2026-12-05 10:17:56,2026-12-05 10:37:56,,aberta,
+79,Whatsapp,Entrega,Maria Silva,2026-12-13 11:15:46,2026-12-13 11:29:46,2026-12-13 13:11:46,resolvida,2
+80,Email,Dúvida sobre produto,João Guedes,2026-12-13 16:18:14,2026-12-13 16:31:14,2026-12-13 17:15:14,resolvida,5
+81,Site,Dúvida sobre produto,Lucas Costa,2026-12-05 12:22:44,2026-12-05 12:37:44,2026-12-05 13:14:44,resolvida,2
+82,Instagram,Cancelamento,João Guedes,2026-11-22 09:34:48,2026-11-22 09:57:48,2026-11-22 10:29:48,resolvida,4
+83,Site,Cobrança,Maria Silva,2026-12-06 11:14:23,2026-12-06 11:20:23,2026-12-06 12:55:23,resolvida,5
+84,Whatsapp,Cobrança,Lucas Costa,2026-12-06 09:44:08,2026-12-06 10:05:08,,abandonada,
+85,Whatsapp,Entrega,Pedro Saboia,2026-11-30 13:30:28,2026-11-30 13:41:28,2026-11-30 13:52:28,resolvida,3
+86,Email,Cobrança,João Guedes,2026-12-03 19:31:04,2026-12-03 19:50:04,2026-12-03 20:01:04,resolvida,2
+87,Site,Cobrança,Maria Silva,2026-12-12 09:35:48,2026-12-12 09:49:48,2026-12-12 11:35:48,resolvida,5
+88,Email,Dúvida sobre produto,Ana Vilela,2026-12-06 10:55:37,2026-12-06 11:09:37,2026-12-06 12:33:37,resolvida,1
+89,Whatsapp,Suporte técnico,Maria Silva,2026-12-07 15:42:05,2026-12-07 15:48:05,2026-12-07 17:03:05,resolvida,1
+90,Email,Dúvida sobre produto,Lucas Costa,2026-11-30 09:18:02,2026-11-30 09:26:02,2026-11-30 10:07:02,resolvida,4
+91,Instagram,Cancelamento,Lucas Costa,2026-11-24 08:51:59,2026-11-24 08:58:59,2026-11-24 10:12:59,resolvida,2
+92,Site,Suporte técnico,João Guedes,2026-12-14 15:10:50,2026-12-14 15:20:50,2026-12-14 17:10:50,resolvida,5
+93,Email,Cobrança,Ana Vilela,2026-11-23 18:19:44,2026-11-23 18:32:44,,abandonada,
+94,Email,Dúvida sobre produto,João Guedes,2026-11-26 13:02:56,2026-11-26 13:16:56,,aberta,
+95,Whatsapp,Cobrança,Maria Silva,2026-11-24 15:53:55,2026-11-24 16:12:55,2026-11-24 16:19:55,resolvida,3
+96,Instagram,Dúvida sobre produto,Lucas Costa,2026-11-25 14:28:58,2026-11-25 14:37:58,2026-11-25 15:56:58,resolvida,4
+97,Email,Cobrança,Ana Vilela,2026-12-04 15:26:21,2026-12-04 15:37:21,2026-12-04 17:31:21,resolvida,2
+98,Email,Cancelamento,Ana Vilela,2026-11-19 11:48:35,2026-11-19 11:50:35,2026-11-19 12:35:35,resolvida,3
+99,Email,Entrega,João Guedes,2026-11-24 11:55:34,2026-11-24 12:10:34,2026-11-24 12:39:34,resolvida,5
+100,Email,Reclamação,Ana Vilela,2026-11-21 12:03:13,2026-11-21 12:12:13,2026-11-21 12:53:13,resolvida,4
+101,Email,Cobrança,João Guedes,2026-11-25 18:38:51,2026-11-25 18:46:51,,aberta,
+102,Whatsapp,Entrega,Ana Vilela,2026-12-13 11:14:53,2026-12-13 11:44:53,2026-12-13 12:04:53,resolvida,2
+103,Site,Entrega,Pedro Saboia,2026-12-02 13:53:30,2026-12-02 14:09:30,2026-12-02 15:24:30,resolvida,2
+104,Instagram,Cobrança,Pedro Saboia,2026-11-21 12:50:54,2026-11-21 13:04:54,2026-11-21 14:49:54,resolvida,5
+105,Whatsapp,Cancelamento,Pedro Saboia,2026-11-19 11:37:37,2026-11-19 11:59:37,2026-11-19 12:23:37,resolvida,4
+106,Site,Cancelamento,Lucas Costa,2026-11-21 14:34:24,2026-11-21 14:49:24,,abandonada,
+107,Instagram,Entrega,Ana Vilela,2026-12-08 18:54:49,2026-12-08 19:08:49,2026-12-08 20:48:49,resolvida,4
+108,Email,Dúvida sobre produto,Maria Silva,2026-11-30 16:02:08,2026-11-30 16:19:08,,abandonada,
+109,Whatsapp,Dúvida sobre produto,João Guedes,2026-11-29 11:58:29,2026-11-29 11:59:29,,aberta,
+110,Instagram,Cobrança,Ana Vilela,2026-11-20 12:16:21,2026-11-20 12:36:21,2026-11-20 14:04:21,resolvida,1
+111,Email,Cancelamento,Ana Vilela,2026-11-18 18:34:02,2026-11-18 18:54:02,2026-11-18 20:19:02,resolvida,3
+112,Whatsapp,Dúvida sobre produto,João Guedes,2026-11-21 23:40:45,2026-11-22 00:08:45,2026-11-22 00:34:45,resolvida,3
+113,Whatsapp,Cancelamento,João Guedes,2026-12-06 18:22:23,2026-12-06 18:36:23,2026-12-06 19:48:23,resolvida,4
+114,Instagram,Suporte técnico,Maria Silva,2026-12-13 14:39:55,2026-12-13 14:52:55,2026-12-13 15:27:55,resolvida,4
+115,Instagram,Suporte técnico,Ana Vilela,2026-11-25 18:16:29,2026-11-25 18:25:29,2026-11-25 20:25:29,resolvida,4
+116,Instagram,Cobrança,Ana Vilela,2026-12-04 18:37:19,2026-12-04 18:58:19,,abandonada,
+117,Email,Cancelamento,Maria Silva,2026-12-03 16:54:30,2026-12-03 16:58:30,2026-12-03 18:16:30,resolvida,3
+118,Site,Cobrança,Ana Vilela,2026-12-07 14:00:36,2026-12-07 14:28:36,2026-12-07 16:08:36,resolvida,1
+119,Email,Cancelamento,Maria Silva,2026-11-26 18:51:22,2026-11-26 18:59:22,2026-11-26 20:23:22,resolvida,3
+120,Instagram,Reclamação,João Guedes,2026-11-17 16:40:41,2026-11-17 16:42:41,2026-11-17 17:43:41,resolvida,1
+121,Instagram,Cobrança,Pedro Saboia,2026-12-05 14:47:26,2026-12-05 14:53:26,2026-12-05 16:38:26,resolvida,5
+122,Site,Entrega,Lucas Costa,2026-11-16 18:17:53,2026-11-16 18:23:53,2026-11-16 20:13:53,resolvida,4
+123,Site,Reclamação,Pedro Saboia,2026-11-20 21:07:29,2026-11-20 21:10:29,2026-11-20 21:43:29,resolvida,4
+124,Site,Cobrança,Ana Vilela,2026-12-15 21:16:34,2026-12-15 21:20:34,2026-12-15 22:51:34,resolvida,3
+125,Site,Cobrança,Maria Silva,2026-11-30 14:01:39,2026-11-30 14:30:39,,abandonada,
+126,Instagram,Reclamação,João Guedes,2026-11-25 11:52:29,2026-11-25 12:22:29,,aberta,
+127,Whatsapp,Suporte técnico,João Guedes,2026-12-14 15:19:31,2026-12-14 15:23:31,2026-12-14 17:21:31,resolvida,5
+128,Email,Cancelamento,Lucas Costa,2026-12-02 09:37:47,2026-12-02 10:01:47,2026-12-02 10:59:47,resolvida,1
+129,Email,Cancelamento,João Guedes,2026-11-23 17:23:13,2026-11-23 17:38:13,2026-11-23 18:13:13,resolvida,3
+130,Site,Entrega,Pedro Saboia,2026-12-14 09:25:17,2026-12-14 09:32:17,,abandonada,
+131,Email,Cobrança,Maria Silva,2026-11-25 19:40:38,2026-11-25 19:41:38,2026-11-25 20:28:38,resolvida,2
+132,Instagram,Cobrança,Lucas Costa,2026-12-09 22:37:13,2026-12-09 23:04:13,,abandonada,
+133,Instagram,Entrega,João Guedes,2026-12-07 11:54:09,2026-12-07 11:59:09,2026-12-07 13:46:09,resolvida,2
+134,Whatsapp,Suporte técnico,João Guedes,2026-12-04 09:50:50,2026-12-04 09:58:50,2026-12-04 10:05:50,resolvida,2
+135,Instagram,Reclamação,Ana Vilela,2026-11-29 11:07:47,2026-11-29 11:10:47,2026-11-29 12:54:47,resolvida,3
+136,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-12-08 14:39:02,2026-12-08 15:03:02,,aberta,
+137,Site,Dúvida sobre produto,João Guedes,2026-12-14 18:30:54,2026-12-14 18:43:54,2026-12-14 19:01:54,resolvida,4
+138,Email,Cobrança,João Guedes,2026-12-05 16:38:09,2026-12-05 16:41:09,2026-12-05 18:05:09,resolvida,5
+139,Site,Dúvida sobre produto,Lucas Costa,2026-11-29 14:18:29,2026-11-29 14:35:29,2026-11-29 14:52:29,resolvida,1
+140,Instagram,Dúvida sobre produto,Ana Vilela,2026-11-17 18:14:26,2026-11-17 18:25:26,,aberta,
+141,Whatsapp,Cancelamento,Ana Vilela,2026-12-05 12:42:16,2026-12-05 12:54:16,,abandonada,
+142,Email,Cobrança,João Guedes,2026-11-19 16:05:05,2026-11-19 16:19:05,2026-11-19 17:58:05,resolvida,3
+143,Whatsapp,Entrega,Lucas Costa,2026-11-28 17:21:42,2026-11-28 17:25:42,2026-11-28 19:21:42,resolvida,4
+144,Whatsapp,Cancelamento,Lucas Costa,2026-12-06 18:22:06,2026-12-06 18:41:06,2026-12-06 19:05:06,resolvida,4
+145,Whatsapp,Cancelamento,Lucas Costa,2026-12-04 10:07:48,2026-12-04 10:16:48,2026-12-04 12:04:48,resolvida,4
+146,Whatsapp,Entrega,Pedro Saboia,2026-12-15 18:11:17,2026-12-15 18:34:17,,aberta,
+147,Site,Cobrança,Maria Silva,2026-11-18 18:09:36,2026-11-18 18:31:36,2026-11-18 18:54:36,resolvida,1
+148,Instagram,Dúvida sobre produto,Ana Vilela,2026-12-01 09:21:10,2026-12-01 09:33:10,2026-12-01 10:19:10,resolvida,5
+149,Whatsapp,Suporte técnico,Maria Silva,2026-11-21 15:39:03,2026-11-21 16:01:03,2026-11-21 17:02:03,resolvida,4
+150,Email,Dúvida sobre produto,Pedro Saboia,2026-12-09 13:48:32,2026-12-09 13:52:32,2026-12-09 14:11:32,resolvida,3
+151,Email,Entrega,Pedro Saboia,2026-12-14 16:14:25,2026-12-14 16:34:25,2026-12-14 17:05:25,resolvida,3
+152,Instagram,Cancelamento,Pedro Saboia,2026-12-05 19:07:00,2026-12-05 19:23:00,,aberta,
+153,Email,Entrega,Maria Silva,2026-11-29 10:35:53,2026-11-29 10:57:53,,aberta,
+154,Whatsapp,Dúvida sobre produto,João Guedes,2026-12-01 08:58:04,2026-12-01 09:26:04,2026-12-01 10:25:04,resolvida,5
+155,Email,Cancelamento,João Guedes,2026-12-03 12:01:20,2026-12-03 12:07:20,,aberta,
+156,Site,Cobrança,Ana Vilela,2026-11-18 15:06:15,2026-11-18 15:20:15,2026-11-18 16:32:15,resolvida,1
+157,Site,Reclamação,Pedro Saboia,2026-12-08 12:21:49,2026-12-08 12:27:49,2026-12-08 13:53:49,resolvida,1
+158,Instagram,Cancelamento,Pedro Saboia,2026-11-22 14:52:41,2026-11-22 15:19:41,2026-11-22 15:37:41,resolvida,2
+159,Instagram,Entrega,Maria Silva,2026-11-21 11:48:41,2026-11-21 11:51:41,2026-11-21 13:34:41,resolvida,4
+160,Email,Reclamação,Lucas Costa,2026-11-25 13:40:39,2026-11-25 13:51:39,,abandonada,
+161,Instagram,Dúvida sobre produto,João Guedes,2026-11-30 15:28:40,2026-11-30 15:38:40,,aberta,
+162,Site,Entrega,João Guedes,2026-12-06 15:29:28,2026-12-06 15:31:28,2026-12-06 17:22:28,resolvida,3
+163,Whatsapp,Entrega,Lucas Costa,2026-11-29 08:24:29,2026-11-29 08:43:29,2026-11-29 10:29:29,resolvida,1
+164,Instagram,Cancelamento,Lucas Costa,2026-11-30 13:32:09,2026-11-30 13:34:09,2026-11-30 15:22:09,resolvida,3
+165,Whatsapp,Entrega,Maria Silva,2026-12-14 21:15:45,2026-12-14 21:30:45,,abandonada,
+166,Instagram,Cancelamento,Pedro Saboia,2026-11-16 14:18:24,2026-11-16 14:32:24,,aberta,
+167,Whatsapp,Reclamação,Pedro Saboia,2026-12-13 16:21:06,2026-12-13 16:39:06,2026-12-13 17:20:06,resolvida,3
+168,Instagram,Cancelamento,João Guedes,2026-11-27 16:42:09,2026-11-27 17:12:09,2026-11-27 18:40:09,resolvida,4
+169,Whatsapp,Cancelamento,Lucas Costa,2026-12-03 09:41:50,2026-12-03 09:52:50,,aberta,
+170,Whatsapp,Reclamação,Ana Vilela,2026-11-29 15:23:01,2026-11-29 15:35:01,2026-11-29 16:07:01,resolvida,3
+171,Email,Suporte técnico,Maria Silva,2026-12-11 19:09:04,2026-12-11 19:19:04,,aberta,
+172,Whatsapp,Reclamação,Pedro Saboia,2026-11-17 09:49:39,2026-11-17 09:54:39,2026-11-17 10:18:39,resolvida,2
+173,Instagram,Reclamação,Ana Vilela,2026-12-14 10:26:23,2026-12-14 10:48:23,,aberta,
+174,Site,Reclamação,Ana Vilela,2026-12-08 21:34:15,2026-12-08 21:44:15,,abandonada,
+175,Instagram,Cancelamento,Lucas Costa,2026-12-01 17:29:49,2026-12-01 17:39:49,,aberta,
+176,Email,Suporte técnico,Maria Silva,2026-11-20 13:38:08,2026-11-20 14:06:08,2026-11-20 15:33:08,resolvida,4
+177,Whatsapp,Reclamação,Lucas Costa,2026-11-18 18:07:18,2026-11-18 18:10:18,,aberta,
+178,Instagram,Dúvida sobre produto,João Guedes,2026-11-16 11:14:52,2026-11-16 11:29:52,,abandonada,
+179,Email,Cobrança,Ana Vilela,2026-11-29 19:23:15,2026-11-29 19:36:15,,abandonada,
+180,Whatsapp,Cancelamento,João Guedes,2026-11-19 12:45:41,2026-11-19 12:56:41,,aberta,
+181,Site,Dúvida sobre produto,Maria Silva,2026-11-21 09:45:30,2026-11-21 10:00:30,2026-11-21 12:00:30,resolvida,1
+182,Instagram,Suporte técnico,Lucas Costa,2026-11-22 02:38:33,2026-11-22 02:52:33,2026-11-22 03:33:33,resolvida,2
+183,Whatsapp,Suporte técnico,Ana Vilela,2026-11-25 11:50:39,2026-11-25 12:05:39,2026-11-25 13:57:39,resolvida,4
+184,Whatsapp,Reclamação,Lucas Costa,2026-11-27 15:15:45,2026-11-27 15:20:45,2026-11-27 15:25:45,resolvida,5
+185,Email,Suporte técnico,João Guedes,2026-11-29 12:23:04,2026-11-29 12:40:04,2026-11-29 14:25:04,resolvida,5
+186,Email,Dúvida sobre produto,João Guedes,2026-11-25 14:24:23,2026-11-25 14:33:23,,aberta,
+187,Whatsapp,Cancelamento,Maria Silva,2026-11-22 12:42:40,2026-11-22 12:46:40,,aberta,
+188,Site,Suporte técnico,João Guedes,2026-12-04 16:34:21,2026-12-04 17:01:21,2026-12-04 18:52:21,resolvida,4
+189,Email,Reclamação,Maria Silva,2026-11-20 21:08:04,2026-11-20 21:31:04,,aberta,
+190,Site,Suporte técnico,João Guedes,2026-11-20 13:12:56,2026-11-20 13:14:56,2026-11-20 13:58:56,resolvida,5
+191,Email,Cancelamento,João Guedes,2026-11-21 12:41:12,2026-11-21 12:51:12,2026-11-21 14:35:12,resolvida,1
+192,Site,Cancelamento,João Guedes,2026-11-20 18:23:27,2026-11-20 18:52:27,2026-11-20 19:53:27,resolvida,4
+193,Instagram,Dúvida sobre produto,Ana Vilela,2026-12-04 12:59:51,2026-12-04 13:16:51,2026-12-04 13:31:51,resolvida,4
+194,Instagram,Entrega,Pedro Saboia,2026-12-05 08:06:05,2026-12-05 08:17:05,2026-12-05 09:01:05,resolvida,4
+195,Email,Suporte técnico,Ana Vilela,2026-12-04 15:28:02,2026-12-04 15:52:02,,abandonada,
+196,Email,Cancelamento,João Guedes,2026-12-13 12:42:40,2026-12-13 12:55:40,2026-12-13 14:42:40,resolvida,2
+197,Instagram,Entrega,Ana Vilela,2026-12-14 20:08:04,2026-12-14 20:16:04,,aberta,
+198,Email,Entrega,João Guedes,2026-11-26 12:09:43,2026-11-26 12:24:43,,abandonada,
+199,Whatsapp,Entrega,Maria Silva,2026-11-29 12:23:25,2026-11-29 12:34:25,2026-11-29 13:10:25,resolvida,1
+200,Instagram,Dúvida sobre produto,Lucas Costa,2026-12-03 03:58:35,2026-12-03 04:02:35,2026-12-03 04:40:35,resolvida,4
+201,Site,Reclamação,Ana Vilela,2026-12-09 10:07:08,2026-12-09 10:35:08,2026-12-09 11:02:08,resolvida,4
+202,Site,Reclamação,Pedro Saboia,2026-11-23 23:04:35,2026-11-23 23:22:35,2026-11-24 00:05:35,resolvida,2
+203,Instagram,Cancelamento,Lucas Costa,2026-12-08 16:07:12,2026-12-08 16:33:12,2026-12-08 18:19:12,resolvida,4
+204,Site,Dúvida sobre produto,Lucas Costa,2026-12-11 03:39:56,2026-12-11 03:42:56,2026-12-11 04:37:56,resolvida,4
+205,Email,Entrega,João Guedes,2026-12-11 14:20:41,2026-12-11 14:23:41,2026-12-11 15:55:41,resolvida,5
+206,Instagram,Suporte técnico,Ana Vilela,2026-11-29 12:58:55,2026-11-29 13:00:55,,aberta,
+207,Site,Suporte técnico,Maria Silva,2026-12-05 14:59:45,2026-12-05 15:07:45,2026-12-05 16:18:45,resolvida,3
+208,Site,Suporte técnico,Lucas Costa,2026-12-07 18:08:40,2026-12-07 18:18:40,2026-12-07 18:34:40,resolvida,5
+209,Instagram,Suporte técnico,Lucas Costa,2026-11-22 15:57:38,2026-11-22 16:08:38,,aberta,
+210,Whatsapp,Cobrança,João Guedes,2026-11-25 14:49:36,2026-11-25 14:58:36,2026-11-25 16:41:36,resolvida,5
+211,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-12-06 12:41:19,2026-12-06 12:57:19,2026-12-06 14:45:19,resolvida,4
+212,Whatsapp,Reclamação,João Guedes,2026-12-10 11:28:26,2026-12-10 11:44:26,2026-12-10 12:32:26,resolvida,5
+213,Site,Reclamação,Pedro Saboia,2026-12-03 09:08:48,2026-12-03 09:20:48,2026-12-03 09:38:48,resolvida,3
+214,Whatsapp,Cancelamento,Ana Vilela,2026-12-08 10:09:06,2026-12-08 10:11:06,2026-12-08 11:05:06,resolvida,5
+215,Instagram,Cancelamento,Lucas Costa,2026-11-22 12:20:12,2026-11-22 12:45:12,2026-11-22 13:55:12,resolvida,4
+216,Site,Dúvida sobre produto,João Guedes,2026-12-13 13:25:32,2026-12-13 13:40:32,,abandonada,
+217,Site,Cobrança,João Guedes,2026-12-06 10:31:38,2026-12-06 11:00:38,,aberta,
+218,Site,Entrega,João Guedes,2026-11-18 16:06:27,2026-11-18 16:11:27,,abandonada,
+219,Email,Cancelamento,João Guedes,2026-12-03 16:03:36,2026-12-03 16:21:36,2026-12-03 17:36:36,resolvida,3
+220,Email,Entrega,Pedro Saboia,2026-11-19 08:39:43,2026-11-19 08:59:43,2026-11-19 09:16:43,resolvida,4
+221,Site,Entrega,Pedro Saboia,2026-11-21 12:09:12,2026-11-21 12:29:12,2026-11-21 13:38:12,resolvida,1
+222,Instagram,Reclamação,Pedro Saboia,2026-11-20 05:30:33,2026-11-20 05:45:33,2026-11-20 07:44:33,resolvida,5
+223,Site,Suporte técnico,Ana Vilela,2026-11-26 09:47:53,2026-11-26 09:57:53,2026-11-26 11:06:53,resolvida,5
+224,Site,Dúvida sobre produto,João Guedes,2026-12-04 14:21:43,2026-12-04 14:25:43,,abandonada,
+225,Whatsapp,Entrega,Ana Vilela,2026-12-07 14:41:50,2026-12-07 15:06:50,2026-12-07 15:40:50,resolvida,1
+226,Instagram,Entrega,Lucas Costa,2026-11-21 14:53:24,2026-11-21 14:58:24,,aberta,
+227,Whatsapp,Suporte técnico,João Guedes,2026-12-01 10:20:26,2026-12-01 10:25:26,2026-12-01 10:56:26,resolvida,4
+228,Email,Reclamação,João Guedes,2026-11-23 13:08:33,2026-11-23 13:15:33,2026-11-23 14:44:33,resolvida,4
+229,Site,Suporte técnico,Ana Vilela,2026-11-16 14:34:21,2026-11-16 14:52:21,2026-11-16 16:35:21,resolvida,3
+230,Instagram,Suporte técnico,Pedro Saboia,2026-11-28 15:19:14,2026-11-28 15:29:14,,aberta,
+231,Email,Cancelamento,Ana Vilela,2026-12-04 16:35:59,2026-12-04 17:05:59,,aberta,
+232,Whatsapp,Entrega,Lucas Costa,2026-12-03 11:57:25,2026-12-03 12:24:25,2026-12-03 14:07:25,resolvida,2
+233,Site,Reclamação,João Guedes,2026-12-04 11:59:28,2026-12-04 12:20:28,2026-12-04 13:26:28,resolvida,2
+234,Site,Entrega,Pedro Saboia,2026-12-11 10:06:39,2026-12-11 10:30:39,2026-12-11 11:06:39,resolvida,1
+235,Instagram,Reclamação,Maria Silva,2026-12-14 15:06:26,2026-12-14 15:17:26,,aberta,
+236,Instagram,Cobrança,Lucas Costa,2026-11-16 09:10:26,2026-11-16 09:31:26,,abandonada,
+237,Email,Reclamação,Maria Silva,2026-11-21 18:18:20,2026-11-21 18:28:20,2026-11-21 20:11:20,resolvida,1
+238,Instagram,Entrega,João Guedes,2026-11-16 15:58:11,2026-11-16 16:12:11,,abandonada,
+239,Whatsapp,Dúvida sobre produto,Ana Vilela,2026-12-10 10:59:47,2026-12-10 11:27:47,,abandonada,
+240,Whatsapp,Cancelamento,Lucas Costa,2026-11-26 18:06:59,2026-11-26 18:17:59,2026-11-26 19:44:59,resolvida,5
+241,Instagram,Entrega,Ana Vilela,2026-12-07 14:12:51,2026-12-07 14:16:51,2026-12-07 15:54:51,resolvida,4
+242,Instagram,Cobrança,Pedro Saboia,2026-11-20 15:18:36,2026-11-20 15:40:36,,aberta,
+243,Email,Dúvida sobre produto,Lucas Costa,2026-12-05 10:05:25,2026-12-05 10:27:25,2026-12-05 10:49:25,resolvida,4
+244,Instagram,Cobrança,Pedro Saboia,2026-12-03 11:15:28,2026-12-03 11:40:28,2026-12-03 12:27:28,resolvida,3
+245,Whatsapp,Cancelamento,Pedro Saboia,2026-11-23 14:15:03,2026-11-23 14:37:03,2026-11-23 15:21:03,resolvida,2
+246,Site,Reclamação,João Guedes,2026-11-25 12:58:18,2026-11-25 13:10:18,2026-11-25 13:43:18,resolvida,2
+247,Email,Reclamação,Lucas Costa,2026-12-04 13:26:44,2026-12-04 13:44:44,,abandonada,
+248,Instagram,Suporte técnico,Lucas Costa,2026-11-18 17:50:05,2026-11-18 18:07:05,2026-11-18 19:42:05,resolvida,3
+249,Whatsapp,Cobrança,Lucas Costa,2026-11-17 08:32:12,2026-11-17 08:51:12,2026-11-17 09:17:12,resolvida,3
+250,Email,Cobrança,Maria Silva,2026-11-23 18:37:31,2026-11-23 18:40:31,,abandonada,
+251,Whatsapp,Dúvida sobre produto,Maria Silva,2026-11-29 13:26:29,2026-11-29 13:45:29,2026-11-29 14:49:29,resolvida,3
+252,Email,Cancelamento,João Guedes,2026-11-22 16:13:37,2026-11-22 16:16:37,2026-11-22 17:05:37,resolvida,1
+253,Whatsapp,Cobrança,Ana Vilela,2026-12-14 14:18:26,2026-12-14 14:24:26,,aberta,
+254,Email,Cancelamento,Ana Vilela,2026-12-01 17:55:58,2026-12-01 18:25:58,2026-12-01 18:40:58,resolvida,5
+255,Site,Cobrança,Maria Silva,2026-11-28 09:25:33,2026-11-28 09:30:33,,aberta,
+256,Whatsapp,Cobrança,Pedro Saboia,2026-12-01 10:43:46,2026-12-01 11:01:46,2026-12-01 11:54:46,resolvida,2
+257,Site,Suporte técnico,Pedro Saboia,2026-12-09 10:59:56,2026-12-09 11:23:56,,aberta,
+258,Email,Entrega,João Guedes,2026-12-08 03:13:04,2026-12-08 03:17:04,2026-12-08 04:19:04,resolvida,5
+259,Whatsapp,Suporte técnico,João Guedes,2026-12-03 15:28:14,2026-12-03 15:46:14,2026-12-03 17:41:14,resolvida,1
+260,Site,Suporte técnico,Lucas Costa,2026-12-05 09:36:38,2026-12-05 10:01:38,2026-12-05 10:47:38,resolvida,2
+261,Instagram,Reclamação,Lucas Costa,2026-12-08 11:26:19,2026-12-08 11:35:19,2026-12-08 12:55:19,resolvida,2
+262,Email,Entrega,Ana Vilela,2026-12-14 15:22:41,2026-12-14 15:44:41,2026-12-14 16:56:41,resolvida,3
+263,Email,Suporte técnico,Pedro Saboia,2026-12-03 16:11:48,2026-12-03 16:29:48,2026-12-03 18:22:48,resolvida,2
+264,Instagram,Dúvida sobre produto,João Guedes,2026-11-28 11:26:26,2026-11-28 11:44:26,2026-11-28 12:38:26,resolvida,2
+265,Site,Reclamação,João Guedes,2026-11-16 11:28:54,2026-11-16 11:40:54,2026-11-16 13:17:54,resolvida,2
+266,Email,Reclamação,Lucas Costa,2026-11-26 06:02:55,2026-11-26 06:05:55,2026-11-26 07:47:55,resolvida,5
+267,Instagram,Dúvida sobre produto,Maria Silva,2026-11-18 16:58:21,2026-11-18 17:08:21,,abandonada,
+268,Instagram,Reclamação,João Guedes,2026-11-22 01:48:30,2026-11-22 02:18:30,2026-11-22 03:40:30,resolvida,2
+269,Instagram,Entrega,Pedro Saboia,2026-11-21 12:18:24,2026-11-21 12:33:24,2026-11-21 13:23:24,resolvida,3
+270,Email,Dúvida sobre produto,João Guedes,2026-11-20 11:46:30,2026-11-20 12:11:30,,aberta,
+271,Site,Cancelamento,Ana Vilela,2026-12-14 18:36:55,2026-12-14 18:44:55,,aberta,
+272,Email,Cancelamento,Maria Silva,2026-12-09 01:21:14,2026-12-09 01:34:14,2026-12-09 02:10:14,resolvida,4
+273,Site,Cancelamento,Ana Vilela,2026-11-22 14:41:47,2026-11-22 14:57:47,2026-11-22 16:35:47,resolvida,3
+274,Email,Suporte técnico,Lucas Costa,2026-11-25 10:03:33,2026-11-25 10:05:33,,aberta,
+275,Whatsapp,Cobrança,Ana Vilela,2026-12-11 08:53:40,2026-12-11 09:01:40,2026-12-11 09:25:40,resolvida,1
+276,Email,Cancelamento,João Guedes,2026-11-26 10:40:42,2026-11-26 11:10:42,2026-11-26 12:16:42,resolvida,4
+277,Email,Cobrança,João Guedes,2026-11-29 01:46:17,2026-11-29 02:04:17,,abandonada,
+278,Email,Suporte técnico,João Guedes,2026-11-16 02:06:33,2026-11-16 02:11:33,2026-11-16 03:35:33,resolvida,5
+279,Site,Cancelamento,Ana Vilela,2026-12-13 11:23:25,2026-12-13 11:38:25,2026-12-13 13:12:25,resolvida,2
+280,Whatsapp,Reclamação,João Guedes,2026-12-13 11:25:24,2026-12-13 11:38:24,2026-12-13 11:50:24,resolvida,1
+281,Whatsapp,Dúvida sobre produto,Ana Vilela,2026-11-25 16:50:21,2026-11-25 17:09:21,,abandonada,
+282,Whatsapp,Suporte técnico,Maria Silva,2026-11-17 21:55:44,2026-11-17 22:24:44,2026-11-17 23:03:44,resolvida,1
+283,Site,Entrega,Lucas Costa,2026-11-24 18:02:11,2026-11-24 18:32:11,,abandonada,
+284,Instagram,Entrega,Maria Silva,2026-11-21 01:52:45,2026-11-21 02:19:45,2026-11-21 02:33:45,resolvida,3
+285,Instagram,Entrega,Ana Vilela,2026-11-24 09:57:34,2026-11-24 10:08:34,2026-11-24 11:47:34,resolvida,2
+286,Whatsapp,Entrega,Pedro Saboia,2026-12-14 17:06:27,2026-12-14 17:14:27,,aberta,
+287,Email,Cancelamento,João Guedes,2026-11-25 12:17:50,2026-11-25 12:32:50,2026-11-25 13:22:50,resolvida,5
+288,Email,Suporte técnico,Lucas Costa,2026-11-24 19:24:05,2026-11-24 19:49:05,2026-11-24 21:36:05,resolvida,2
+289,Whatsapp,Cancelamento,Maria Silva,2026-12-03 16:45:50,2026-12-03 17:06:50,2026-12-03 18:00:50,resolvida,3
+290,Whatsapp,Cobrança,Pedro Saboia,2026-12-01 12:23:48,2026-12-01 12:32:48,2026-12-01 12:48:48,resolvida,2
+291,Email,Cobrança,João Guedes,2026-12-13 13:22:35,2026-12-13 13:25:35,2026-12-13 15:10:35,resolvida,3
+292,Whatsapp,Cancelamento,Ana Vilela,2026-12-03 18:49:05,2026-12-03 19:13:05,,abandonada,
+293,Instagram,Entrega,Lucas Costa,2026-12-10 18:43:24,2026-12-10 18:49:24,2026-12-10 19:32:24,resolvida,3
+294,Whatsapp,Suporte técnico,Ana Vilela,2026-12-07 13:26:19,2026-12-07 13:42:19,,aberta,
+295,Instagram,Reclamação,Ana Vilela,2026-11-26 12:39:12,2026-11-26 12:54:12,2026-11-26 13:37:12,resolvida,1
+296,Site,Entrega,Ana Vilela,2026-11-20 19:55:21,2026-11-20 20:10:21,2026-11-20 21:59:21,resolvida,5
+297,Site,Entrega,Maria Silva,2026-11-30 09:20:11,2026-11-30 09:33:11,,abandonada,
+298,Email,Entrega,Maria Silva,2026-12-05 11:24:17,2026-12-05 11:51:17,,aberta,
+299,Instagram,Entrega,Lucas Costa,2026-12-10 12:43:49,2026-12-10 13:01:49,2026-12-10 14:39:49,resolvida,4
+300,Instagram,Dúvida sobre produto,Pedro Saboia,2026-11-19 19:44:04,2026-11-19 20:11:04,,aberta,
+301,Email,Suporte técnico,Pedro Saboia,2026-12-08 17:16:42,2026-12-08 17:21:42,,aberta,
+302,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-11-30 17:37:25,2026-11-30 17:55:25,2026-11-30 19:51:25,resolvida,4
+303,Site,Reclamação,Lucas Costa,2026-11-26 14:40:58,2026-11-26 14:43:58,2026-11-26 15:19:58,resolvida,3
+304,Whatsapp,Entrega,Ana Vilela,2026-11-21 09:21:50,2026-11-21 09:35:50,2026-11-21 09:52:50,resolvida,3
+305,Instagram,Dúvida sobre produto,Pedro Saboia,2026-12-03 10:29:49,2026-12-03 10:51:49,2026-12-03 12:00:49,resolvida,2
+306,Whatsapp,Dúvida sobre produto,João Guedes,2026-12-06 12:26:58,2026-12-06 12:29:58,2026-12-06 14:07:58,resolvida,2
+307,Site,Dúvida sobre produto,Maria Silva,2026-11-29 12:30:22,2026-11-29 12:46:22,2026-11-29 14:23:22,resolvida,4
+308,Site,Cobrança,João Guedes,2026-12-15 11:54:21,2026-12-15 12:15:21,2026-12-15 14:02:21,resolvida,2
+309,Instagram,Entrega,Maria Silva,2026-11-28 19:10:21,2026-11-28 19:28:21,2026-11-28 20:32:21,resolvida,2
+310,Instagram,Suporte técnico,Ana Vilela,2026-12-03 17:01:47,2026-12-03 17:21:47,,abandonada,
+311,Email,Dúvida sobre produto,João Guedes,2026-11-23 13:13:13,2026-11-23 13:22:13,,aberta,
+312,Whatsapp,Entrega,João Guedes,2026-11-20 17:55:34,2026-11-20 18:01:34,2026-11-20 18:31:34,resolvida,4
+313,Email,Entrega,Pedro Saboia,2026-11-26 09:24:39,2026-11-26 09:37:39,2026-11-26 10:26:39,resolvida,3
+314,Instagram,Reclamação,Pedro Saboia,2026-11-16 18:39:37,2026-11-16 18:42:37,2026-11-16 19:27:37,resolvida,1
+315,Whatsapp,Suporte técnico,Pedro Saboia,2026-11-23 10:09:32,2026-11-23 10:22:32,2026-11-23 10:44:32,resolvida,5
+316,Instagram,Dúvida sobre produto,Lucas Costa,2026-11-23 12:58:41,2026-11-23 13:28:41,,abandonada,
+317,Email,Cancelamento,Maria Silva,2026-12-10 14:20:53,2026-12-10 14:35:53,2026-12-10 16:30:53,resolvida,3
+318,Email,Suporte técnico,Maria Silva,2026-11-19 20:24:35,2026-11-19 20:41:35,2026-11-19 21:38:35,resolvida,4
+319,Email,Dúvida sobre produto,Maria Silva,2026-12-13 12:36:01,2026-12-13 13:02:01,,aberta,
+320,Site,Suporte técnico,Lucas Costa,2026-12-06 11:10:49,2026-12-06 11:25:49,2026-12-06 13:08:49,resolvida,4
+321,Whatsapp,Entrega,João Guedes,2026-12-07 14:49:34,2026-12-07 15:16:34,,abandonada,
+322,Whatsapp,Reclamação,Ana Vilela,2026-11-28 14:13:27,2026-11-28 14:17:27,,aberta,
+323,Instagram,Cancelamento,João Guedes,2026-12-01 15:16:22,2026-12-01 15:44:22,,aberta,
+324,Whatsapp,Suporte técnico,Maria Silva,2026-11-20 13:47:37,2026-11-20 14:10:37,2026-11-20 15:45:37,resolvida,5
+325,Instagram,Entrega,Maria Silva,2026-11-20 15:13:52,2026-11-20 15:20:52,,aberta,
+326,Site,Entrega,Lucas Costa,2026-12-10 14:20:45,2026-12-10 14:30:45,2026-12-10 15:09:45,resolvida,5
+327,Whatsapp,Suporte técnico,Ana Vilela,2026-11-16 22:03:17,2026-11-16 22:31:17,2026-11-17 00:05:17,resolvida,2
+328,Site,Suporte técnico,Ana Vilela,2026-11-30 10:09:36,2026-11-30 10:30:36,2026-11-30 11:28:36,resolvida,4
+329,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-11-22 13:17:44,2026-11-22 13:47:44,,abandonada,
+330,Email,Cancelamento,Lucas Costa,2026-12-15 13:55:49,2026-12-15 14:23:49,,aberta,
+331,Email,Reclamação,Pedro Saboia,2026-11-18 16:04:50,2026-11-18 16:22:50,2026-11-18 17:21:50,resolvida,2
+332,Site,Cancelamento,Pedro Saboia,2026-11-28 13:36:08,2026-11-28 13:55:08,,abandonada,
+333,Whatsapp,Cobrança,João Guedes,2026-11-25 17:50:53,2026-11-25 18:05:53,2026-11-25 19:59:53,resolvida,2
+334,Whatsapp,Dúvida sobre produto,Maria Silva,2026-11-23 13:58:08,2026-11-23 14:27:08,2026-11-23 14:52:08,resolvida,3
+335,Site,Cancelamento,João Guedes,2026-12-04 09:42:57,2026-12-04 10:03:57,2026-12-04 10:58:57,resolvida,3
+336,Instagram,Dúvida sobre produto,João Guedes,2026-11-23 16:06:00,2026-11-23 16:13:00,2026-11-23 16:34:00,resolvida,5
+337,Email,Cobrança,João Guedes,2026-11-23 10:21:52,2026-11-23 10:25:52,,abandonada,
+338,Instagram,Dúvida sobre produto,João Guedes,2026-12-08 13:24:05,2026-12-08 13:48:05,,aberta,
+339,Site,Cancelamento,Maria Silva,2026-12-03 09:49:52,2026-12-03 10:14:52,,abandonada,
+340,Instagram,Cobrança,Lucas Costa,2026-11-27 15:00:39,2026-11-27 15:21:39,2026-11-27 16:10:39,resolvida,2
+341,Instagram,Dúvida sobre produto,Lucas Costa,2026-11-24 15:28:55,2026-11-24 15:35:55,2026-11-24 15:52:55,resolvida,2
+342,Email,Cancelamento,Ana Vilela,2026-12-05 16:50:08,2026-12-05 16:58:08,2026-12-05 17:13:08,resolvida,2
+343,Site,Reclamação,João Guedes,2026-11-18 14:54:42,2026-11-18 15:23:42,2026-11-18 16:34:42,resolvida,5
+344,Email,Cancelamento,João Guedes,2026-11-20 14:57:50,2026-11-20 15:05:50,2026-11-20 15:24:50,resolvida,2
+345,Whatsapp,Entrega,João Guedes,2026-12-04 13:59:20,2026-12-04 14:04:20,2026-12-04 15:56:20,resolvida,5
+346,Instagram,Dúvida sobre produto,João Guedes,2026-12-15 13:37:04,2026-12-15 13:38:04,2026-12-15 13:48:04,resolvida,1
+347,Email,Entrega,Pedro Saboia,2026-11-25 19:45:32,2026-11-25 20:10:32,2026-11-25 21:44:32,resolvida,4
+348,Instagram,Cancelamento,João Guedes,2026-12-06 08:05:32,2026-12-06 08:35:32,2026-12-06 10:23:32,resolvida,2
+349,Email,Entrega,João Guedes,2026-12-06 14:44:27,2026-12-06 15:08:27,,abandonada,
+350,Instagram,Cobrança,Ana Vilela,2026-12-12 10:29:39,2026-12-12 10:49:39,2026-12-12 12:19:39,resolvida,2
+351,Instagram,Reclamação,João Guedes,2026-12-10 09:31:22,2026-12-10 09:48:22,2026-12-10 11:38:22,resolvida,3
+352,Instagram,Reclamação,Pedro Saboia,2026-11-22 09:56:07,2026-11-22 10:21:07,,abandonada,
+353,Email,Cancelamento,Lucas Costa,2026-12-13 11:16:45,2026-12-13 11:35:45,2026-12-13 12:43:45,resolvida,4
+354,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-12-10 14:23:10,2026-12-10 14:32:10,,aberta,
+355,Whatsapp,Suporte técnico,Lucas Costa,2026-12-15 18:02:54,2026-12-15 18:30:54,2026-12-15 18:40:54,resolvida,4
+356,Instagram,Suporte técnico,João Guedes,2026-11-28 12:51:58,2026-11-28 13:14:58,,aberta,
+357,Site,Suporte técnico,Ana Vilela,2026-11-16 12:46:20,2026-11-16 12:55:20,,aberta,
+358,Whatsapp,Entrega,João Guedes,2026-12-10 14:14:51,2026-12-10 14:31:51,,abandonada,
+359,Whatsapp,Dúvida sobre produto,Pedro Saboia,2026-11-21 20:54:19,2026-11-21 21:05:19,2026-11-21 22:08:19,resolvida,1
+360,Site,Entrega,Pedro Saboia,2026-11-22 12:39:15,2026-11-22 12:54:15,2026-11-22 14:02:15,resolvida,2
+361,Instagram,Suporte técnico,João Guedes,2026-11-16 16:26:01,2026-11-16 16:34:01,2026-11-16 18:00:01,resolvida,1
+362,Whatsapp,Reclamação,Ana Vilela,2026-11-18 20:47:46,2026-11-18 20:57:46,2026-11-18 22:09:46,resolvida,2
+363,Whatsapp,Suporte técnico,Pedro Saboia,2026-12-13 12:02:58,2026-12-13 12:10:58,,abandonada,
+364,Site,Dúvida sobre produto,João Guedes,2026-11-27 14:06:32,2026-11-27 14:11:32,2026-11-27 15:06:32,resolvida,1
+365,Whatsapp,Dúvida sobre produto,Maria Silva,2026-12-08 15:18:16,2026-12-08 15:46:16,2026-12-08 17:33:16,resolvida,4
+366,Site,Cancelamento,Ana Vilela,2026-12-07 16:14:04,2026-12-07 16:21:04,2026-12-07 18:04:04,resolvida,5
+367,Whatsapp,Suporte técnico,Ana Vilela,2026-12-01 09:20:26,2026-12-01 09:24:26,2026-12-01 11:07:26,resolvida,2
+368,Email,Cancelamento,João Guedes,2026-12-13 13:10:51,2026-12-13 13:32:51,2026-12-13 15:07:51,resolvida,5
+369,Site,Suporte técnico,João Guedes,2026-11-23 04:15:22,2026-11-23 04:28:22,2026-11-23 05:59:22,resolvida,3
+370,Instagram,Cobrança,Ana Vilela,2026-11-18 11:28:35,2026-11-18 11:52:35,2026-11-18 12:09:35,resolvida,4
+371,Instagram,Cobrança,João Guedes,2026-12-14 09:53:49,2026-12-14 10:01:49,2026-12-14 11:51:49,resolvida,4
+372,Whatsapp,Entrega,Lucas Costa,2026-12-07 12:58:52,2026-12-07 13:01:52,2026-12-07 13:14:52,resolvida,2
+373,Email,Suporte técnico,João Guedes,2026-11-17 18:54:53,2026-11-17 19:20:53,2026-11-17 19:30:53,resolvida,4
+374,Email,Reclamação,Ana Vilela,2026-11-30 06:01:24,2026-11-30 06:23:24,2026-11-30 07:13:24,resolvida,2
+375,Site,Cancelamento,Ana Vilela,2026-11-17 18:09:02,2026-11-17 18:29:02,2026-11-17 19:05:02,resolvida,3
+376,Email,Cobrança,João Guedes,2026-12-07 13:24:08,2026-12-07 13:38:08,2026-12-07 15:36:08,resolvida,5
+377,Whatsapp,Dúvida sobre produto,Pedro Saboia,2026-11-30 10:34:50,2026-11-30 10:50:50,2026-11-30 12:07:50,resolvida,5
+378,Site,Suporte técnico,João Guedes,2026-12-05 11:38:14,2026-12-05 11:39:14,,abandonada,
+379,Whatsapp,Dúvida sobre produto,Lucas Costa,2026-12-04 17:49:37,2026-12-04 17:57:37,,abandonada,
+380,Instagram,Cancelamento,Lucas Costa,2026-11-19 09:50:58,2026-11-19 10:14:58,2026-11-19 10:47:58,resolvida,5
+381,Email,Cancelamento,Maria Silva,2026-12-10 18:15:37,2026-12-10 18:26:37,,aberta,
+382,Whatsapp,Reclamação,Pedro Saboia,2026-11-27 16:36:09,2026-11-27 16:55:09,,abandonada,
+383,Email,Entrega,Pedro Saboia,2026-12-10 17:31:02,2026-12-10 17:34:02,2026-12-10 18:56:02,resolvida,2
+384,Email,Cobrança,Pedro Saboia,2026-11-16 02:39:12,2026-11-16 03:05:12,2026-11-16 04:41:12,resolvida,2
+385,Site,Cobrança,João Guedes,2026-12-11 18:37:45,2026-12-11 19:07:45,2026-12-11 19:26:45,resolvida,5
+386,Whatsapp,Cancelamento,Ana Vilela,2026-11-27 18:06:21,2026-11-27 18:16:21,2026-11-27 18:41:21,resolvida,4
+387,Email,Reclamação,Pedro Saboia,2026-12-10 17:45:35,2026-12-10 18:08:35,,abandonada,
+388,Site,Suporte técnico,Lucas Costa,2026-11-19 15:11:24,2026-11-19 15:21:24,,aberta,
+389,Instagram,Reclamação,João Guedes,2026-11-23 11:36:25,2026-11-23 12:04:25,,abandonada,
+390,Whatsapp,Suporte técnico,Lucas Costa,2026-12-05 20:58:51,2026-12-05 21:18:51,2026-12-05 22:35:51,resolvida,1
+391,Instagram,Cancelamento,João Guedes,2026-12-08 19:22:20,2026-12-08 19:28:20,2026-12-08 19:44:20,resolvida,3
+392,Site,Suporte técnico,Maria Silva,2026-11-23 13:04:22,2026-11-23 13:13:22,,aberta,
+393,Whatsapp,Dúvida sobre produto,Ana Vilela,2026-11-22 16:26:10,2026-11-22 16:55:10,2026-11-22 18:52:10,resolvida,4
+394,Email,Cobrança,Ana Vilela,2026-11-20 12:55:36,2026-11-20 13:16:36,,aberta,
+395,Email,Cobrança,João Guedes,2026-12-06 10:01:20,2026-12-06 10:10:20,,abandonada,
+396,Instagram,Dúvida sobre produto,Maria Silva,2026-11-22 08:04:35,2026-11-22 08:33:35,,abandonada,
+397,Email,Reclamação,João Guedes,2026-12-02 12:41:10,2026-12-02 13:01:10,,abandonada,
+398,Whatsapp,Cancelamento,Maria Silva,2026-12-09 09:26:44,2026-12-09 09:44:44,,aberta,
+399,Site,Reclamação,Pedro Saboia,2026-12-06 16:15:06,2026-12-06 16:17:06,2026-12-06 17:32:06,resolvida,4
+400,Site,Cobrança,Ana Vilela,2026-12-13 09:18:52,2026-12-13 09:40:52,2026-12-13 10:46:52,resolvida,2
+401,Instagram,Suporte técnico,Pedro Saboia,2026-12-13 09:30:54,2026-12-13 09:34:54,2026-12-13 10:29:54,resolvida,4
+402,Site,Cobrança,Lucas Costa,2026-12-03 13:11:23,2026-12-03 13:40:23,2026-12-03 14:08:23,resolvida,4
+403,Email,Dúvida sobre produto,Pedro Saboia,2026-12-08 05:53:17,2026-12-08 06:12:17,2026-12-08 07:53:17,resolvida,1
+404,Site,Entrega,Ana Vilela,2026-11-21 09:37:14,2026-11-21 09:55:14,2026-11-21 10:49:14,resolvida,5
+405,Email,Entrega,Maria Silva,2026-11-30 12:19:05,2026-11-30 12:32:05,,abandonada,
+406,Instagram,Cobrança,Ana Vilela,2026-12-10 16:10:13,2026-12-10 16:36:13,2026-12-10 16:46:13,resolvida,4
+407,Email,Suporte técnico,Maria Silva,2026-11-19 08:38:16,2026-11-19 08:49:16,,abandonada,
+408,Whatsapp,Cobrança,Ana Vilela,2026-11-28 18:25:35,2026-11-28 18:36:35,,abandonada,
+409,Whatsapp,Reclamação,Lucas Costa,2026-11-27 14:33:50,2026-11-27 14:47:50,2026-11-27 15:11:50,resolvida,2
+410,Whatsapp,Cobrança,Lucas Costa,2026-11-21 14:06:50,2026-11-21 14:16:50,,abandonada,
+411,Email,Cancelamento,Ana Vilela,2026-11-25 18:31:36,2026-11-25 18:51:36,2026-11-25 19:18:36,resolvida,3
+412,Email,Cobrança,Ana Vilela,2026-11-17 12:56:21,2026-11-17 13:19:21,2026-11-17 14:59:21,resolvida,4
+413,Site,Cobrança,Pedro Saboia,2026-11-19 18:50:19,2026-11-19 19:00:19,2026-11-19 20:07:19,resolvida,1
+414,Instagram,Suporte técnico,Pedro Saboia,2026-11-22 21:28:49,2026-11-22 21:55:49,2026-11-22 23:33:49,resolvida,4
+415,Whatsapp,Suporte técnico,Ana Vilela,2026-12-09 15:58:52,2026-12-09 16:12:52,,aberta,
+416,Site,Cobrança,Lucas Costa,2026-11-20 17:10:04,2026-11-20 17:20:04,,aberta,
+417,Whatsapp,Suporte técnico,Maria Silva,2026-11-17 12:53:12,2026-11-17 13:20:12,2026-11-17 13:29:12,resolvida,4
+418,Site,Reclamação,Maria Silva,2026-12-07 06:23:52,2026-12-07 06:38:52,2026-12-07 08:04:52,resolvida,1
+419,Instagram,Cancelamento,Ana Vilela,2026-11-26 16:28:11,2026-11-26 16:56:11,2026-11-26 18:11:11,resolvida,3
+420,Site,Reclamação,João Guedes,2026-12-06 12:01:24,2026-12-06 12:03:24,2026-12-06 13:21:24,resolvida,2
+421,Instagram,Reclamação,Maria Silva,2026-12-07 18:41:26,2026-12-07 18:58:26,2026-12-07 20:42:26,resolvida,1
+422,Instagram,Reclamação,Maria Silva,2026-11-26 13:51:00,2026-11-26 13:59:00,2026-11-26 15:47:00,resolvida,3
+423,Site,Dúvida sobre produto,Ana Vilela,2026-11-18 16:22:29,2026-11-18 16:31:29,2026-11-18 17:14:29,resolvida,5
+424,Email,Entrega,João Guedes,2026-12-15 17:32:42,2026-12-15 17:59:42,,aberta,
+425,Site,Cancelamento,João Guedes,2026-11-30 14:04:21,2026-11-30 14:13:21,2026-11-30 16:08:21,resolvida,3
+426,Site,Suporte técnico,Maria Silva,2026-11-29 11:48:15,2026-11-29 12:17:15,2026-11-29 14:11:15,resolvida,5
+427,Site,Reclamação,Maria Silva,2026-11-22 12:01:41,2026-11-22 12:17:41,,abandonada,
+428,Email,Dúvida sobre produto,Ana Vilela,2026-11-22 11:02:37,2026-11-22 11:25:37,,abandonada,
+429,Site,Reclamação,Maria Silva,2026-11-24 17:34:40,2026-11-24 18:00:40,2026-11-24 19:30:40,resolvida,3
+430,Instagram,Reclamação,Lucas Costa,2026-12-10 14:18:06,2026-12-10 14:34:06,2026-12-10 15:12:06,resolvida,5
+431,Instagram,Reclamação,Pedro Saboia,2026-11-25 17:05:14,2026-11-25 17:17:14,2026-11-25 19:13:14,resolvida,3
+432,Site,Cancelamento,Pedro Saboia,2026-11-27 13:18:29,2026-11-27 13:46:29,2026-11-27 13:57:29,resolvida,5
+433,Whatsapp,Dúvida sobre produto,Maria Silva,2026-11-29 14:07:55,2026-11-29 14:29:55,2026-11-29 15:12:55,resolvida,4
+434,Instagram,Suporte técnico,Maria Silva,2026-12-05 06:26:36,2026-12-05 06:55:36,,abandonada,
+435,Site,Reclamação,Maria Silva,2026-11-21 13:05:31,2026-11-21 13:16:31,2026-11-21 13:43:31,resolvida,3
+436,Whatsapp,Dúvida sobre produto,Pedro Saboia,2026-12-09 15:48:49,2026-12-09 15:54:49,2026-12-09 16:19:49,resolvida,4
+437,Whatsapp,Suporte técnico,Lucas Costa,2026-12-02 17:40:27,2026-12-02 17:53:27,2026-12-02 18:59:27,resolvida,4
+438,Instagram,Reclamação,Pedro Saboia,2026-12-15 00:57:20,2026-12-15 01:22:20,,aberta,
+439,Whatsapp,Reclamação,Maria Silva,2026-12-08 10:44:56,2026-12-08 10:56:56,2026-12-08 11:14:56,resolvida,4
+440,Site,Suporte técnico,João Guedes,2026-11-19 13:02:19,2026-11-19 13:12:19,2026-11-19 14:23:19,resolvida,5
+441,Email,Reclamação,Maria Silva,2026-12-05 14:57:31,2026-12-05 15:09:31,,aberta,
+442,Email,Cobrança,Maria Silva,2026-12-08 09:46:08,2026-12-08 09:53:08,,aberta,
+443,Instagram,Cobrança,Pedro Saboia,2026-11-23 15:41:50,2026-11-23 15:43:50,2026-11-23 17:09:50,resolvida,3
+444,Whatsapp,Entrega,João Guedes,2026-11-24 17:06:41,2026-11-24 17:33:41,2026-11-24 19:06:41,resolvida,1
+445,Email,Cobrança,Lucas Costa,2026-12-07 12:30:44,2026-12-07 12:35:44,2026-12-07 14:07:44,resolvida,1
+446,Whatsapp,Reclamação,Lucas Costa,2026-12-07 11:39:38,2026-12-07 12:02:38,2026-12-07 13:53:38,resolvida,1
+447,Whatsapp,Cancelamento,João Guedes,2026-11-20 14:06:31,2026-11-20 14:13:31,2026-11-20 15:57:31,resolvida,3
+448,Instagram,Cancelamento,Ana Vilela,2026-12-06 17:10:02,2026-12-06 17:28:02,2026-12-06 17:59:02,resolvida,4
+449,Whatsapp,Cobrança,João Guedes,2026-11-16 11:07:53,2026-11-16 11:26:53,2026-11-16 11:50:53,resolvida,1
+450,Whatsapp,Reclamação,João Guedes,2026-11-17 17:16:41,2026-11-17 17:24:41,2026-11-17 18:06:41,resolvida,3
+451,Whatsapp,Suporte técnico,João Guedes,2026-11-18 13:18:23,2026-11-18 13:44:23,2026-11-18 14:43:23,resolvida,1
+452,Whatsapp,Cobrança,Maria Silva,2026-11-24 09:41:10,2026-11-24 09:52:10,2026-11-24 10:53:10,resolvida,5
+453,Whatsapp,Cancelamento,Pedro Saboia,2026-12-10 11:07:25,2026-12-10 11:20:25,,abandonada,
+454,Email,Reclamação,Ana Vilela,2026-11-20 11:26:41,2026-11-20 11:55:41,,aberta,
+455,Whatsapp,Suporte técnico,João Guedes,2026-12-02 09:58:37,2026-12-02 10:14:37,,aberta,
+456,Instagram,Entrega,Ana Vilela,2026-11-21 16:22:39,2026-11-21 16:23:39,,abandonada,
+457,Instagram,Dúvida sobre produto,Ana Vilela,2026-12-12 18:56:26,2026-12-12 19:11:26,2026-12-12 19:49:26,resolvida,3
+458,Instagram,Reclamação,Pedro Saboia,2026-11-29 01:33:44,2026-11-29 01:56:44,2026-11-29 02:56:44,resolvida,2
+459,Email,Suporte técnico,Lucas Costa,2026-11-17 13:39:03,2026-11-17 13:40:03,2026-11-17 14:05:03,resolvida,5
+460,Email,Suporte técnico,João Guedes,2026-11-21 18:31:20,2026-11-21 18:39:20,2026-11-21 19:19:20,resolvida,1
+461,Email,Dúvida sobre produto,Maria Silva,2026-12-13 14:29:28,2026-12-13 14:55:28,2026-12-13 15:11:28,resolvida,4
+462,Whatsapp,Dúvida sobre produto,João Guedes,2026-12-12 13:25:26,2026-12-12 13:27:26,2026-12-12 13:32:26,resolvida,1
+463,Site,Entrega,Lucas Costa,2026-12-09 17:41:42,2026-12-09 17:56:42,,abandonada,
+464,Whatsapp,Suporte técnico,Ana Vilela,2026-12-05 12:35:49,2026-12-05 12:55:49,2026-12-05 14:31:49,resolvida,3
+465,Whatsapp,Cobrança,Maria Silva,2026-12-15 16:21:22,2026-12-15 16:48:22,2026-12-15 18:35:22,resolvida,3
+466,Site,Reclamação,João Guedes,2026-12-14 14:57:10,2026-12-14 15:13:10,2026-12-14 16:49:10,resolvida,4
+467,Instagram,Suporte técnico,João Guedes,2026-11-16 09:54:25,2026-11-16 10:01:25,2026-11-16 11:46:25,resolvida,2
+468,Whatsapp,Dúvida sobre produto,João Guedes,2026-11-16 16:40:53,2026-11-16 17:02:53,2026-11-16 18:45:53,resolvida,4
+469,Instagram,Dúvida sobre produto,João Guedes,2026-11-29 13:47:03,2026-11-29 14:05:03,,abandonada,
+470,Email,Entrega,Maria Silva,2026-11-23 17:37:11,2026-11-23 18:01:11,,aberta,
+471,Site,Entrega,Ana Vilela,2026-12-02 09:38:58,2026-12-02 10:01:58,,aberta,
+472,Site,Cancelamento,Ana Vilela,2026-11-20 11:08:08,2026-11-20 11:22:08,2026-11-20 13:20:08,resolvida,5
+473,Site,Reclamação,Lucas Costa,2026-11-25 11:13:12,2026-11-25 11:20:12,2026-11-25 12:02:12,resolvida,3
+474,Instagram,Reclamação,Maria Silva,2026-11-29 18:34:44,2026-11-29 18:55:44,2026-11-29 19:14:44,resolvida,3
+475,Email,Reclamação,Lucas Costa,2026-12-06 14:56:54,2026-12-06 15:10:54,,aberta,
+476,Whatsapp,Dúvida sobre produto,Maria Silva,2026-12-14 14:42:03,2026-12-14 14:49:03,2026-12-14 16:34:03,resolvida,2
+477,Site,Suporte técnico,João Guedes,2026-11-23 22:50:18,2026-11-23 22:57:18,,aberta,
+478,Email,Cobrança,Lucas Costa,2026-11-18 03:43:47,2026-11-18 04:01:47,,abandonada,
+479,Email,Suporte técnico,Lucas Costa,2026-11-20 16:50:51,2026-11-20 17:13:51,2026-11-20 18:43:51,resolvida,1
+480,Email,Dúvida sobre produto,Pedro Saboia,2026-11-28 19:03:00,2026-11-28 19:27:00,2026-11-28 20:51:00,resolvida,4
+481,Site,Entrega,Lucas Costa,2026-11-22 17:38:12,2026-11-22 18:03:12,,aberta,
+482,Email,Suporte técnico,João Guedes,2026-12-10 10:11:47,2026-12-10 10:28:47,2026-12-10 10:38:47,resolvida,4
+483,Site,Suporte técnico,Maria Silva,2026-11-27 11:54:16,2026-11-27 11:55:16,2026-11-27 13:30:16,resolvida,2
+484,Site,Entrega,João Guedes,2026-11-21 04:59:40,2026-11-21 05:19:40,,aberta,
+485,Site,Cobrança,Pedro Saboia,2026-11-29 11:14:11,2026-11-29 11:31:11,2026-11-29 12:40:11,resolvida,2
+486,Email,Cobrança,Pedro Saboia,2026-12-08 12:56:13,2026-12-08 13:18:13,2026-12-08 14:09:13,resolvida,3
+487,Email,Entrega,João Guedes,2026-12-12 10:42:22,2026-12-12 10:57:22,2026-12-12 12:24:22,resolvida,5
+488,Instagram,Cobrança,Pedro Saboia,2026-12-03 18:58:50,2026-12-03 19:02:50,2026-12-03 20:16:50,resolvida,3
+489,Site,Entrega,Lucas Costa,2026-12-01 02:31:02,2026-12-01 02:41:02,,abandonada,
+490,Whatsapp,Cobrança,Maria Silva,2026-11-21 10:34:34,2026-11-21 10:35:34,2026-11-21 11:06:34,resolvida,2
+491,Email,Cobrança,Maria Silva,2026-11-28 18:53:44,2026-11-28 19:22:44,,abandonada,
+492,Whatsapp,Reclamação,Maria Silva,2026-12-15 17:29:45,2026-12-15 17:40:45,2026-12-15 17:54:45,resolvida,1
+493,Site,Entrega,João Guedes,2026-11-27 10:52:14,2026-11-27 11:22:14,2026-11-27 12:16:14,resolvida,4
+494,Email,Cancelamento,João Guedes,2026-12-03 15:43:07,2026-12-03 16:01:07,2026-12-03 17:38:07,resolvida,5
+495,Whatsapp,Reclamação,João Guedes,2026-12-04 07:59:32,2026-12-04 08:03:32,2026-12-04 09:35:32,resolvida,3
+496,Site,Dúvida sobre produto,Ana Vilela,2026-12-03 15:52:42,2026-12-03 15:53:42,2026-12-03 17:06:42,resolvida,2
+497,Email,Entrega,Pedro Saboia,2026-11-25 09:09:19,2026-11-25 09:31:19,,abandonada,
+498,Site,Cobrança,Lucas Costa,2026-11-18 20:35:09,2026-11-18 20:39:09,2026-11-18 21:57:09,resolvida,5
+499,Whatsapp,Cancelamento,Maria Silva,2026-11-22 12:47:57,2026-11-22 13:11:57,2026-11-22 14:08:57,resolvida,5
+500,Instagram,Suporte técnico,Lucas Costa,2026-11-19 09:16:12,2026-11-19 09:20:12,2026-11-19 11:07:12,resolvida,5
