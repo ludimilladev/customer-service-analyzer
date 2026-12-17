@@ -15,7 +15,8 @@ cursor.execute ("""
 
 
 cursor.execute("SELECT * FROM livros WHERE paginas > ?", (200,))
-for linha in cursor.fetchall():
-    print(linha)
+print(f"{'id':>4} | {'titulo':<15} | {'paginas':<15}")
+for id,titulo,paginas in cursor.fetchall():
+    print(f"{id:>4} | {titulo:<25} | {paginas:<25}")
 
 conexao.close() #fecha a conexão com o banco de dados

@@ -31,15 +31,17 @@ Python 3, SQLite, SQL.
 git clone https://github.com/ludimilladev/customer-service-analyzer.git
 cd customer-service-analyzer
 python3 gerar_dados.py
+python3 carregar_dados.py
+python3 relatorio.py
 ```
 
 ## Perguntas que o projeto responde
 
 - [X] Quais são os horários de pico?
-- [ ] Qual o tempo médio da primeira resposta por canal?
-- [ ] Quais assuntos mais geram conversas?
-- [ ] Qual a taxa de resolução por atendente?
-- [ ] Qual a nota média de satisfação por assunto?
+- [X] Qual o tempo médio da primeira resposta por canal?
+- [X] Quais assuntos mais geram conversas?
+- [X] Qual a taxa de resolução por atendente?
+- [X] Qual a nota média de satisfação por assunto?
 
 ## Decisões do projeto
 
@@ -51,6 +53,6 @@ python3 gerar_dados.py
 ## Status
 
 - [x] Gerador de dados
-- [ ] Carga no banco
-- [ ] Consultas SQL
-- [ ] Relatório
+- [X] Carga no banco
+- [X] Consultas SQL
+- [X] Relatório

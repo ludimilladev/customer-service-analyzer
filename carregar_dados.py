@@ -5,8 +5,6 @@ import sqlite3
 
 
 def criar_tabela(cursor):
-     
-   
 
     cursor.execute(""" DROP TABLE IF EXISTS conversas""")
 
