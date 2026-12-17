@@ -1,3 +1,4 @@
 .env
 *.db
 teste_sqlite.py
+.idea/
